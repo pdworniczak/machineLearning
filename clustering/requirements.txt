@@ -1,0 +1,4 @@
+matplotlib
+numpy
+scikit-learn>=1.10
+scipy
